@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "icu-mortality"
+version = "1.0.0"
+description = "ICU mortality prediction with and without outcome leakage"
+requires-python = ">=3.10"
+dependencies = ["matplotlib>=3.8", "numpy>=1.26", "pandas>=2.1", "scikit-learn>=1.4"]
+
+[project.optional-dependencies]
+cnn = ["tensorflow>=2.16"]
+dev = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

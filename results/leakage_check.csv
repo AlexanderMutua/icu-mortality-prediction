@@ -1,0 +1,4 @@
+,survived ICU,died in ICU
+died in hospital,0.0461,1.0
+died within 28 days,0.0704,1.0
+recorded as a death (not censored),0.2036,1.0
